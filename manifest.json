@@ -1,22 +1,22 @@
 {
     "Schema":  3,
-    "LauncherVersion": "2.2.1",
-  "LauncherUpdate": {
-    "Version": "2.2.1",
-    "SetupUrl": "https://github.com/blaki99/TheOtherSide-updates/releases/download/launcher-v2.2.1/TheOtherSide-Launcher-2.2.1-Setup.exe",
-    "SetupSha256": "0f30d862bb9b1150641bf89d0e91e44cdb896cd2a3a981ae10cf061085fcb9bb",
-    "MinimumVersion": "",
-    "Notes": "Gdy czeka aktualizacja, przycisk Sprawdź aktualizacje zmienia się w Aktualizuj."
-  },
+    "LauncherVersion":  "2.2.1",
+    "LauncherUpdate":  {
+                           "Version":  "2.2.1",
+                           "SetupUrl":  "https://github.com/blaki99/TheOtherSide-updates/releases/download/launcher-v2.2.1/TheOtherSide-Launcher-2.2.1-Setup.exe",
+                           "SetupSha256":  "0f30d862bb9b1150641bf89d0e91e44cdb896cd2a3a981ae10cf061085fcb9bb",
+                           "MinimumVersion":  "",
+                           "Notes":  "Gdy czeka aktualizacja, przycisk Sprawdź aktualizacje zmienia się w Aktualizuj."
+                       },
     "Builds":  [
                    {
                        "BuildId":  "25134893",
                        "Branch":  "public",
                        "Preferred":  true,
                        "AmongUsVersion":  "2026.9.29",
-                       "ModVersion":  "v2.9",
-                       "PackageUrl":  "https://github.com/blaki99/TheOtherSide-updates/releases/download/v2.9/TOS29.zip",
-                       "PackageSha256":  "CD55015AA5808181883BD2D16FE37318B58D8B2824B8E621F8E450929C83315F",
+                       "ModVersion":  "v3.0",
+                       "PackageUrl":  "https://github.com/blaki99/TheOtherSide-updates/releases/download/v3.0/TOS30.zip",
+                       "PackageSha256":  "C69F41153EDA32A5B43938F62C1B31ACAA0A5ED97B65468B4978F4DB9C8BD79E",
                        "GameManifestUrl":  "https://raw.githubusercontent.com/blaki99/TheOtherSide-updates/main/game-manifests/25134893.json",
                        "GameManifestSha256":  "DBF4782F939195EB9E4D3F3B3C9E617FA90F54C7ECA0F1239D9C7A85E9CFFC43",
                        "ModFiles":  [
@@ -247,8 +247,8 @@
                                         },
                                         {
                                             "Path":  "BepInEx/plugins/MiraAPI.dll",
-                                            "Length":  2405376,
-                                            "Sha256":  "B832C81C9421304B61BA8657D93046DCAFD4E93E8F31125D0D68738844538B71"
+                                            "Length":  2405888,
+                                            "Sha256":  "FEA8CD38F2ECD14D19F5A7C6C0A33BC145F6E21CE1066D2C490435B7D88AEE75"
                                         },
                                         {
                                             "Path":  "BepInEx/plugins/Reactor.dll",
@@ -257,8 +257,8 @@
                                         },
                                         {
                                             "Path":  "BepInEx/plugins/TheOtherSide.dll",
-                                            "Length":  83187712,
-                                            "Sha256":  "D5035A7DF8C187BEFE15F9940CFD591C95B0B749D72855D0B7BB0EE872CF7BF1"
+                                            "Length":  83241472,
+                                            "Sha256":  "D009514B572F32C5D97C06D172A32F9C602C5222BDA2958F49AB12318C83BE46"
                                         },
                                         {
                                             "Path":  "BepInEx/plugins/touhats.bundle",
@@ -272,8 +272,8 @@
                                         },
                                         {
                                             "Path":  "changelog.txt",
-                                            "Length":  2409,
-                                            "Sha256":  "89C9041E2470E5A2AFBAAA59BE9EB0A4AD4418F4059B70063AB823C660C75562"
+                                            "Length":  3357,
+                                            "Sha256":  "C3FED27F04E0D1DC2B9CBFCA7DACFEC9863128286A0B43A9A7D8E6EC045CCC23"
                                         },
                                         {
                                             "Path":  "doorstop_config.ini",
@@ -1238,12 +1238,12 @@
                                         {
                                             "Path":  "RANKING.txt",
                                             "Length":  2493,
-                                            "Sha256":  "7512EA83D64AD3D296FAAE1B1629CDCF893E3C0ECE32FE33F0EE8D27D559EC68"
+                                            "Sha256":  "FF042000B0EC2F6ACC58D9D055CF9CF3A8181852732D052C1FAC7F364B523581"
                                         },
                                         {
                                             "Path":  "SHA256SUMS.txt",
                                             "Length":  24910,
-                                            "Sha256":  "FBBE7A29758985B0948105BFCCAB962F7DFCB0CAFD5B84C65BF5C63E695DD9A5"
+                                            "Sha256":  "835A1F5D3FE6F0DB2458AD62F4D000874CE2DBCAE202763D4A0BCC9CFDFA7646"
                                         },
                                         {
                                             "Path":  "winhttp.dll",
@@ -1260,10 +1260,10 @@
                            "AppVersion":  "7489",
                            "Preferred":  false,
                            "AmongUsVersion":  "2026.9.29",
-                           "ModVersion":  "v2.9",
-                           "Description":  "ToS v2.9 (epic)",
-                           "PackageUrl":  "https://github.com/blaki99/TheOtherSide-updates/releases/download/v2.9/TOS29-Epic.zip",
-                           "PackageSha256":  "D7A1D974C9A2E4676E729419162D5509F6DE36CB9D770C0A516D47971C25CB2E",
+                           "ModVersion":  "v3.0",
+                           "Description":  "ToS v3.0 (epic)",
+                           "PackageUrl":  "https://github.com/blaki99/TheOtherSide-updates/releases/download/v3.0/TOS30-Epic.zip",
+                           "PackageSha256":  "6202DF84C242EA2E7C67112E39C41D4455ED35A78D5D1ED98D76565AAD13BE82",
                            "GameManifestUrl":  "https://raw.githubusercontent.com/blaki99/TheOtherSide-updates/main/game-manifests/epic-7489.json",
                            "GameManifestSha256":  "A3B80F25E398807E4C5AD443560637CF785AAD7E264CB27DCBBB4046EAD636D2",
                            "ModFiles":  [
@@ -1494,8 +1494,8 @@
                                             },
                                             {
                                                 "Path":  "BepInEx/plugins/MiraAPI.dll",
-                                                "Length":  2405376,
-                                                "Sha256":  "B832C81C9421304B61BA8657D93046DCAFD4E93E8F31125D0D68738844538B71"
+                                                "Length":  2405888,
+                                                "Sha256":  "FEA8CD38F2ECD14D19F5A7C6C0A33BC145F6E21CE1066D2C490435B7D88AEE75"
                                             },
                                             {
                                                 "Path":  "BepInEx/plugins/Reactor.dll",
@@ -1504,8 +1504,8 @@
                                             },
                                             {
                                                 "Path":  "BepInEx/plugins/TheOtherSide.dll",
-                                                "Length":  83187712,
-                                                "Sha256":  "D5035A7DF8C187BEFE15F9940CFD591C95B0B749D72855D0B7BB0EE872CF7BF1"
+                                                "Length":  83241472,
+                                                "Sha256":  "D009514B572F32C5D97C06D172A32F9C602C5222BDA2958F49AB12318C83BE46"
                                             },
                                             {
                                                 "Path":  "BepInEx/plugins/touhats.bundle",
@@ -1519,8 +1519,8 @@
                                             },
                                             {
                                                 "Path":  "changelog.txt",
-                                                "Length":  2409,
-                                                "Sha256":  "89C9041E2470E5A2AFBAAA59BE9EB0A4AD4418F4059B70063AB823C660C75562"
+                                                "Length":  3357,
+                                                "Sha256":  "C3FED27F04E0D1DC2B9CBFCA7DACFEC9863128286A0B43A9A7D8E6EC045CCC23"
                                             },
                                             {
                                                 "Path":  "doorstop_config.ini",
@@ -2490,12 +2490,12 @@
                                             {
                                                 "Path":  "RANKING.txt",
                                                 "Length":  2493,
-                                                "Sha256":  "7512EA83D64AD3D296FAAE1B1629CDCF893E3C0ECE32FE33F0EE8D27D559EC68"
+                                                "Sha256":  "FF042000B0EC2F6ACC58D9D055CF9CF3A8181852732D052C1FAC7F364B523581"
                                             },
                                             {
                                                 "Path":  "SHA256SUMS.txt",
                                                 "Length":  24996,
-                                                "Sha256":  "7A91CAAF7944A8E2F99CD01DA449DD11824CA1F9B7EE3D850DD560DC12488C07"
+                                                "Sha256":  "08AF163A81762731CE058B69A9F799FC73796980A97DCE5A1B1381AB3A1CF16D"
                                             },
                                             {
                                                 "Path":  "winhttp.dll",

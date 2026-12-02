@@ -1,0 +1,501 @@
+{
+  "Schema": 1,
+  "BuildId": "26576233",
+  "Files": [
+    {
+      "Path": "Among Us.exe",
+      "Length": 666624,
+      "Sha256": "209D0CDA85A2F86A46B6F3F97843DFEE86D18259C987708376F6E1BF87D208E3"
+    },
+    {
+      "Path": "Among Us_Data/app.info",
+      "Length": 19,
+      "Sha256": "7110F165350438828AB224F0550DC060FB8FB2773B573D75AF61CA86EF98F54C"
+    },
+    {
+      "Path": "Among Us_Data/boot.config",
+      "Length": 130,
+      "Sha256": "5570217BFCDF6EB3742E3D75686770B2BA8BD54CC395E0FAA539008915431A76"
+    },
+    {
+      "Path": "Among Us_Data/globalgamemanagers",
+      "Length": 234316,
+      "Sha256": "F708946EBD96B4991022B51FC84A57974BC881A6E52F10B7A097FFF89589F569"
+    },
+    {
+      "Path": "Among Us_Data/globalgamemanagers.assets",
+      "Length": 506576,
+      "Sha256": "B8F4E78EA0335DEBF6286771F7FEE91A7F008275120A3F0CBF0911A2003FB318"
+    },
+    {
+      "Path": "Among Us_Data/globalgamemanagers.assets.resS",
+      "Length": 623200,
+      "Sha256": "7C6EBD98430618884F0B000E6DC8415F78F3C8DF6221F2C35194BF34535246F6"
+    },
+    {
+      "Path": "Among Us_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "Length": 15566456,
+      "Sha256": "F38B682197F55875A4F6360D1083F79944D80890BBE8FBC8304CC94B62DB6B06"
+    },
+    {
+      "Path": "Among Us_Data/il2cpp_data/Resources/mscorlib.dll-resources.dat",
+      "Length": 337563,
+      "Sha256": "C5BAA176A5B72CD545266340E42102D393A5E43D38C95796BC828918BB95277F"
+    },
+    {
+      "Path": "Among Us_Data/il2cpp_data/Resources/System.Data.dll-resources.dat",
+      "Length": 93718,
+      "Sha256": "98A7950EC6DE3242C2E190DFA630188DFA32511A125542B94BAA952D1C757D49"
+    },
+    {
+      "Path": "Among Us_Data/il2cpp_data/Resources/System.Drawing.dll-resources.dat",
+      "Length": 25453,
+      "Sha256": "7C33AA707BC3FDC83991B81A97D6FC622B140762A767300F08F616C2C0A91255"
+    },
+    {
+      "Path": "Among Us_Data/level0",
+      "Length": 1568,
+      "Sha256": "454D2005FA4D552D2C0719E5CD11A66B23FA72810B19ACCD277E6A5EDA181CC0"
+    },
+    {
+      "Path": "Among Us_Data/level1",
+      "Length": 98564,
+      "Sha256": "2A837A750F8976FD0A31DE7A838CB6CBD90BCA3D3147963337A742A8A960DFD7"
+    },
+    {
+      "Path": "Among Us_Data/level2",
+      "Length": 1857168,
+      "Sha256": "FB20E480C2CB178B5922A5C407489F988A1C387B86084BD335453CC2DBD9A718"
+    },
+    {
+      "Path": "Among Us_Data/level3",
+      "Length": 42452,
+      "Sha256": "6BD7C8B270B69212676188A87D734F8A9D58B885B28A3FE4F6EF43E6D076D83E"
+    },
+    {
+      "Path": "Among Us_Data/level4",
+      "Length": 535736,
+      "Sha256": "B22DFBEFC6ECA3F39D119E2CEEF46988771DFD1E76AE9920E2407FE0208CE52A"
+    },
+    {
+      "Path": "Among Us_Data/level5",
+      "Length": 541784,
+      "Sha256": "847F2EE827BD3C55368FC470ED60CB2B719C32A9B7E2F7E7474A867FFC404009"
+    },
+    {
+      "Path": "Among Us_Data/level6",
+      "Length": 59956,
+      "Sha256": "20CCDABCC78C028B3A10F402B6D8592DA4A1AC18E83CE0917D1E7AB4FBEA1177"
+    },
+    {
+      "Path": "Among Us_Data/level7",
+      "Length": 261828,
+      "Sha256": "F63F095AAF922AC2B3CA014E3530CF996C5D0EDAE7BF89B038FB043B840E89C3"
+    },
+    {
+      "Path": "Among Us_Data/level8",
+      "Length": 289684,
+      "Sha256": "8B9157D6F3CA621C809D52DDFD8C45AC75DE100DA163AADB919DA7C3A4B09F32"
+    },
+    {
+      "Path": "Among Us_Data/level9",
+      "Length": 220560,
+      "Sha256": "1347E0841F4C81693E6832D8067C79F7C32B52BDD222753C8805FACE1A510DF9"
+    },
+    {
+      "Path": "Among Us_Data/Plugins/x86_64/discord_game_sdk.dll",
+      "Length": 3889464,
+      "Sha256": "BF857C06F322FA55112680AC6E5BF4F8D8821CCF46CAD567D6CF90FAC359832D"
+    },
+    {
+      "Path": "Among Us_Data/Plugins/x86_64/EOSSDK-Win64-Shipping.dll",
+      "Length": 18367464,
+      "Sha256": "B5B023265A160112BDAB17BC7E5175D02D8DB8EEC8D8BC04B749B06A5914E523"
+    },
+    {
+      "Path": "Among Us_Data/Plugins/x86_64/Microsoft_Xbox_Services_141_GDK_C_Thunks.dll",
+      "Length": 2119040,
+      "Sha256": "58133981F9527ABB8F5470D275E5D425AE639B6E333132C113CF95B36E220C0B"
+    },
+    {
+      "Path": "Among Us_Data/Plugins/x86_64/Rewired_DirectInput.dll",
+      "Length": 107008,
+      "Sha256": "5B97128066E2470D16B0CAC708A7A9E8C95376522F16333A4455429CB17C5DCA"
+    },
+    {
+      "Path": "Among Us_Data/Plugins/x86_64/Rewired_WindowsGamingInput.dll",
+      "Length": 153088,
+      "Sha256": "946478C5E8F61CBE75C6D70E3AABE2766126605CBA45DDB579A5EF38FB198E98"
+    },
+    {
+      "Path": "Among Us_Data/Plugins/x86_64/steam_api64.dll",
+      "Length": 265504,
+      "Sha256": "CA1FA9A7609AB10B7926400559CF073E5888423CC156AF72C6027D72A89EEA73"
+    },
+    {
+      "Path": "Among Us_Data/Plugins/x86_64/tess2.dll",
+      "Length": 35840,
+      "Sha256": "36A12AAB5BD62FA285EB7EA7FA9AFC8302A4E4C0D6AAC2483F4DAACFDF10F024"
+    },
+    {
+      "Path": "Among Us_Data/Plugins/x86_64/XGamingRuntimeThunks.dll",
+      "Length": 76160,
+      "Sha256": "69C55C82218B1E42CF9A9EDD14A0395F74B24D8CE54F88973B099A46CF1E35BB"
+    },
+    {
+      "Path": "Among Us_Data/resources.assets",
+      "Length": 26851248,
+      "Sha256": "0A9E7D8A4244C2ADA96D94972C723E7603021CF5B57529CFAE8F9BEA39C60DA6"
+    },
+    {
+      "Path": "Among Us_Data/resources.assets.resS",
+      "Length": 28558544,
+      "Sha256": "1E70BC4448B55E133F93B4D8D5A173E99B401113B2917DDE9379E99DA2F79452"
+    },
+    {
+      "Path": "Among Us_Data/resources.resource",
+      "Length": 14048,
+      "Sha256": "B832A487CD77392BEBCFDFF19833B3B3BC97BD255D0E232DD58F0B994F0C5FCB"
+    },
+    {
+      "Path": "Among Us_Data/Resources/unity default resources",
+      "Length": 1564240,
+      "Sha256": "D6C3C5465EE5F1D3479AF42C0833754A6F0B6C2897BC0BF35D37D944B1EA258B"
+    },
+    {
+      "Path": "Among Us_Data/Resources/unity_builtin_extra",
+      "Length": 236900,
+      "Sha256": "DB056FC9788D4F4E93D7C3BD8655CDE5A4A11A7245715A06F79011A72521ABE3"
+    },
+    {
+      "Path": "Among Us_Data/RuntimeInitializeOnLoads.json",
+      "Length": 2210,
+      "Sha256": "70A6CB086BDA64984ABFE1C890D9E1D5B5DE24EFC956945EA898C59720CD4E62"
+    },
+    {
+      "Path": "Among Us_Data/ScriptingAssemblies.json",
+      "Length": 4332,
+      "Sha256": "D38238954D64CB32F89021AB4DB7E9BE4ECD4A91D80192B5DEC5CB36AD7BD74E"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets0.assets",
+      "Length": 1441188,
+      "Sha256": "C67C8DAE5B905A72903A59DDAC6FC383AFA459A966ACCF386E1C919195608EE6"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets1.assets",
+      "Length": 181080,
+      "Sha256": "CCE3EFD9045DC4D1F662D9C783B8B1B42F6E94D65E28726862BC6A409EF4EB3A"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets1.assets.resS",
+      "Length": 18079568,
+      "Sha256": "D143F5765948E5BE49F779AC2B43C67601D7EB3FE880E6DC44D9FD40162F961D"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets1.resource",
+      "Length": 205760,
+      "Sha256": "D517537751B257C5898859F6E9A332B58C90DD0F44A33AF09FD62750646869A2"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets2.assets",
+      "Length": 11694356,
+      "Sha256": "6D4D89E1A7823FB568CF0C2DCA663C0CBFFB03BC733F6431E6286ADF8AA32DBB"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets2.assets.resS",
+      "Length": 207612336,
+      "Sha256": "E347F2147563342B98ADEFC25ABD3B015C883E4CAC678B8290881C6FA5BA4CD8"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets2.resource",
+      "Length": 39149312,
+      "Sha256": "B7FB55EB3763AFF93B858DC1444DA2F65868A9209E830B46174684A0C32B7E8C"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets3.assets",
+      "Length": 103180,
+      "Sha256": "B404A0409F1F9F493B507EC98C6FC5DCD34C3B4A780F535EEBF3A7F8A84424E9"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets4.assets",
+      "Length": 2478500,
+      "Sha256": "BB8D3CF13ECBF485D4F59D1CA6DBD2691058CB24000CF7B75563D963005AC0DF"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets4.assets.resS",
+      "Length": 24955456,
+      "Sha256": "C62C7D0D878140F8D3BF70FE7310228BACD8AFD5A2C6B1B5C2C3222161567B24"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets4.resource",
+      "Length": 2209248,
+      "Sha256": "AE0DD46FD8F3B92F3C99B34E448D3D444A17CCFF874B88C76ADC972493371C72"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets5.assets",
+      "Length": 168257,
+      "Sha256": "A501DD328558D227F10A0236AB548E5558C0A65024A74F91CE3A5A77487603CA"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets6.assets",
+      "Length": 14196,
+      "Sha256": "9682A800BF2510270F27622FF91F6782ED684C25638A18E2C93FCE6F664F9A34"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets6.resource",
+      "Length": 1798848,
+      "Sha256": "EA187653C30E115E830D725790DA12A98E9D4F9567106D0E232CC463E5498CAC"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets7.assets",
+      "Length": 110964,
+      "Sha256": "A56FE5B5229D4F6BE7E69D911849662D598ECFB01092EFFE27D274C6639D946F"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets7.assets.resS",
+      "Length": 16739328,
+      "Sha256": "BD527E8022AB5B63A9DA232DD3333C882AB330E7A18550204ECB4DF6E5CA1578"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets8.assets",
+      "Length": 48612,
+      "Sha256": "F38845472296383D48CC998ADF8328A61794ADEE72092699239CCCE263A8C284"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets8.resource",
+      "Length": 499392,
+      "Sha256": "3ACE4644F9A58F4BD26D6DC811593B7726615FF2DD4CC4CFDBCE5DC01B2134DD"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets9.assets",
+      "Length": 1925916,
+      "Sha256": "4313726CA3D37DFDA755C18E6C2722F5291DE3A18540F842E356AC00A5011B62"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets9.assets.resS",
+      "Length": 12317808,
+      "Sha256": "0838C8C895F084EAB80E72D23C268F4737131B7DB4F70D52E19AAD8F98EAFAFF"
+    },
+    {
+      "Path": "Among Us_Data/sharedassets9.resource",
+      "Length": 1932640,
+      "Sha256": "06A345ABB35404A43DD27FF7522CF032993ADE6F922F1AF2F0458EAA15ACD6CB"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/AddressablesLink/link.xml",
+      "Length": 30071,
+      "Sha256": "58BB2B3D9AED5D855637E43573FA666CB9597F776F7DC403BBEE93C4193FE584"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/catalog.json",
+      "Length": 1147038,
+      "Sha256": "A46BAD7D9EDFF8FF9D72EDCA98A228CB1A8BB7B7498DB3FA2BE5B2F559BD5EDC"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/settings.json",
+      "Length": 3636,
+      "Sha256": "638DEADDD0A6FCDA470685AA00F81B87207D59315BA3792595F6526251E8A3B7"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/0e13d00f4e855a64ab6bfe6989b0ff98_unitybuiltinshaders.bundle",
+      "Length": 54337,
+      "Sha256": "B23CE5230DF2AAE7EC70B1BBC1B0D7FF8E1BCDC21859AFE1ADF32CBBF2EAFF8A"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/2024_birthday_beans_assets_all.bundle",
+      "Length": 239722,
+      "Sha256": "428DB66B4FD625F2C70A38D61F6D3FE483257345019AEC00AA6C543AD86A6F38"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/2024beanbundle1_assets_all.bundle",
+      "Length": 2218368,
+      "Sha256": "B9A2A48C6A933661DF71CFBF7E58372D979EF2ABA28197A740C4303A1B0BD65A"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/2025beanbuffer2_assets_all.bundle",
+      "Length": 5227898,
+      "Sha256": "CC8B610CC68B6C009A7B4FDD0E5CA6C2207101A9FFE2F9DB33D20A18E9EA553B"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/anniversaryslothmask_assets_all.bundle",
+      "Length": 29899,
+      "Sha256": "86B714AAA15AB3B0C11E52FF376C6F4C196324218116EC47634B141250390EFF"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/atlacubea_assets_all.bundle",
+      "Length": 9606296,
+      "Sha256": "BE4FEE3DE7F55662900E19AF1307C47C546BF69557A0184EBA40C03384147F9B"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/atlacubeb_assets_all.bundle",
+      "Length": 18661540,
+      "Sha256": "DD9F1B341C2183BB70924DAA8335740C07DA34493335752B20E4F74CB5FFD653"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/bday2026_assets_all.bundle",
+      "Length": 25580,
+      "Sha256": "8C0DB37637B2660D27A91F2F527AB3C19F4960854B004FCF3FABACD5409B7BB6"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/cosmica_assets_all.bundle",
+      "Length": 20227997,
+      "Sha256": "DBF40A56D8DACBD66148408A00A68D489CE1FC90BC0C2DEE9958D264A148F5D4"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/cosmicb_assets_all.bundle",
+      "Length": 250658,
+      "Sha256": "BD7242BCCC37D075865CA3977AC766E98C241F7B8BF1B6316786710BF45EBEC4"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/cosmicubelny24_assets_all.bundle",
+      "Length": 20576613,
+      "Sha256": "6C2B5D866D71F9520A5F7218703FACDBD8869258DD668ED58E37BC6E1B391101"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/critrolecubea_assets_all.bundle",
+      "Length": 14789672,
+      "Sha256": "2E995F2B4E312465FA42BE5555DF62EF9657EC428C8D4DBF3CEF3F2436FEDBEC"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/critrolecubeb_assets_all.bundle",
+      "Length": 19157025,
+      "Sha256": "0BDBD8E50E2F7A57A3E14DC79795758A699C3410E19A33C88832CC5DEE84848A"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/edgeworth_assets_all.bundle",
+      "Length": 812659,
+      "Sha256": "A9DD4CC6555CAF129538C6CFAC23A42329044CA37D4BB7A50237DF5ADBE7D14F"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/genshin_assets_all.bundle",
+      "Length": 1617951,
+      "Sha256": "E0C8D81EC94420090D0D82C1400CDE437DDAC950BBA3533F0435D6DB30758E1C"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/hanami_assets_all.bundle",
+      "Length": 21830252,
+      "Sha256": "7E0A51EE2D6DFDB44F467519143F1B1C18A40EBCA4B2ADF685B1C34E43C0522B"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/impostormonth_2026_assets_all.bundle",
+      "Length": 8558,
+      "Sha256": "C9534CA56BD3D176244BEC4C58BEB84527CF855E9CF5B60B7F7E07119D2151DB"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/initialcosmetics_assets_all.bundle",
+      "Length": 207653288,
+      "Sha256": "142ECA57C3B40624C43FCE09073703494F49D4BFA9C9718871EFD4A7426746D6"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/initialmaps_assets_all.bundle",
+      "Length": 148565768,
+      "Sha256": "204FC4BDE5AC246E7AAA223C571095CD72721511D41514B0C5F3361638407082"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/kamurocho_assets_all.bundle",
+      "Length": 32729790,
+      "Sha256": "B0A4996C4CD46538BA22B975F6A3F99C671F6AAD805AD01C99CAD42A7A21D5F6"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/nye2025_assets_all.bundle",
+      "Length": 40727,
+      "Sha256": "F4553F2266BCD3B67441B4D3F08D66B9F8B9F340D7A1F670EB11E7F7C68F54D7"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/nye2026_assets_all.bundle",
+      "Length": 34543,
+      "Sha256": "C47485635BE935204E5D8C261F183FE8260758EF1372E218415C764AD932D725"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/nye2027_assets_all.bundle",
+      "Length": 32755,
+      "Sha256": "DBE326AF1B9485EB56CAD32F1261509EE52C25D5618A8C253C85F21B33B691EE"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/pawsnclaws_assets_all.bundle",
+      "Length": 28493197,
+      "Sha256": "BC2EA8ABBC538423AEDB6F68DA56FF85D294BE6E59FA208A19980AA06D8C900D"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/phoenixwright_assets_all.bundle",
+      "Length": 1187977,
+      "Sha256": "A550D368359C58EA73F2E7DACF5E705B37CCA6FC94E18C6C6A9EB79B88FC41B9"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/projectparasitecubea_assets_all.bundle",
+      "Length": 8585845,
+      "Sha256": "667C409A60069EBB0D66A26BBC136E7A6807C48730315BFD8EDE5F3E6C80C814"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/projectparasitecubeb_assets_all.bundle",
+      "Length": 18593227,
+      "Sha256": "22BC28A97E5969BC1955B35806D0FEFEDCFD4E999C6C9D2A7E446DE90CBE9594"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/racingcubea_assets_all.bundle",
+      "Length": 7436514,
+      "Sha256": "CCE4B7480268F8D88D7CC0B9822467782BF6FE86D899472A03805745356F5607"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/racingcubeb_assets_all.bundle",
+      "Length": 18346733,
+      "Sha256": "F97E995191085C5464D629FDD4B1FABAB30445F86F06B8CB6CCCDCB9EDB94981"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/referencedatagroup_assets_all_f9d695c3a2fd65107168a77b00aee37a.bundle",
+      "Length": 2296309,
+      "Sha256": "0B5504393B6AF244F2B9434C49A9F7F8D2CD5712737153AAC3851EC531471CB6"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/stardewa_assets_all.bundle",
+      "Length": 6063181,
+      "Sha256": "BEDE9726A7C032E0A10608A073BD27DC910A8196AA9646BBACF258B9CAA415C0"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/stardewb_assets_all.bundle",
+      "Length": 18809212,
+      "Sha256": "8F353FCC94AD2483C89901F6C5E166D6F0DCF38BDF3A4BF01C2A7B2BC60D45D6"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/CustomAssetPacksData.json",
+      "Length": 137,
+      "Sha256": "E5EDA2692AE02BE0F1CE3D669227489FB13EF417C13A6BE8E268DF7F831A2B14"
+    },
+    {
+      "Path": "Among Us_Data/StreamingAssets/UnityServicesProjectConfiguration.json",
+      "Length": 1131,
+      "Sha256": "5BF3EE48E2C79C48D7B814B0E89918D95FE0D8A71D25F20D461891197572F736"
+    },
+    {
+      "Path": "baselib.dll",
+      "Length": 417984,
+      "Sha256": "3C4E0B62ECD46CC79E1D1AFDAD115770C7F32C9F60F77EA6AB80EA781508E63D"
+    },
+    {
+      "Path": "GameAssembly.dll",
+      "Length": 55213056,
+      "Sha256": "31042596E987D00A8A2F1E14A74EFF3F78ADC7852A0AB222D733340B833AA7F1"
+    },
+    {
+      "Path": "msvcp140.dll",
+      "Length": 436624,
+      "Sha256": "DF7920F190D05F677367058E03A63C9B59E47A7395AB513CF9D0DCEE1EC486F3"
+    },
+    {
+      "Path": "UnityCrashHandler64.exe",
+      "Length": 1184960,
+      "Sha256": "1F6A218F18A646E0DD2DA9F1C93B90F141D8143D34B8C30618B6D199196A48B6"
+    },
+    {
+      "Path": "UnityPlayer.dll",
+      "Length": 30738856,
+      "Sha256": "889D912DA7A6897C469253A810EAA7682D12D0E3F2432F61F879F4152714AF95"
+    },
+    {
+      "Path": "vcruntime140.dll",
+      "Length": 76152,
+      "Sha256": "827F03554E5EACCB970BB9E53136A8D96BE5FD2748572EEE1A1F7616F36D9ABE"
+    }
+  ]
+}

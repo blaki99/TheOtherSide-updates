@@ -158,6 +158,11 @@
       "Sha256": "B832A487CD77392BEBCFDFF19833B3B3BC97BD255D0E232DD58F0B994F0C5FCB"
     },
     {
+      "Path": "Among Us_Data/Resources/AmongUsHelper.exe",
+      "Length": 6656,
+      "Sha256": "51C606C433AAE256B030E94650F0170AA9560F1350EE8580830144F5846CFA0B"
+    },
+    {
       "Path": "Among Us_Data/Resources/unity default resources",
       "Length": 1564240,
       "Sha256": "D6C3C5465EE5F1D3479AF42C0833754A6F0B6C2897BC0BF35D37D944B1EA258B"

@@ -1,12 +1,12 @@
 {
     "Schema":  3,
-    "LauncherVersion":  "2.2.1",
+    "LauncherVersion":  "2.2.2",
     "LauncherUpdate":  {
-                           "Version":  "2.2.1",
-                           "SetupUrl":  "https://github.com/blaki99/TheOtherSide-updates/releases/download/launcher-v2.2.1/TheOtherSide-Launcher-2.2.1-Setup.exe",
-                           "SetupSha256":  "0f30d862bb9b1150641bf89d0e91e44cdb896cd2a3a981ae10cf061085fcb9bb",
+                           "Version":  "2.2.2",
+                           "SetupUrl":  "https://github.com/blaki99/TheOtherSide-updates/releases/download/launcher-v2.2.2/TheOtherSide-Launcher-2.2.2-Setup.exe",
+                           "SetupSha256":  "78f0ae6406195c1a31921d16cea52066b80ea008a5efe7722cc850f05e96d45d",
                            "MinimumVersion":  "",
-                           "Notes":  "Gdy czeka aktualizacja, przycisk Sprawdź aktualizacje zmienia się w Aktualizuj."
+                           "Notes":  "Poprawione rozpoznawanie folderu Among Us z Epic Games."
                        },
     "Builds":  [
                    {
